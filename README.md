@@ -18,6 +18,7 @@ Includes **Mongo Express** for easy database management — all running in separ
 ## ⚙️ Run Locally
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
-docker-compose up -d --build
+https://github.com/Vaidik-Gampawar/dockerized-node-mongo-app.git
+cd dockerized-node-mongo-app
+docker build -t vaidik05/dockerized-node-mongo-app .
+docker compose -f docker-compose.yaml up -d
